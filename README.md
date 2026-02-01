@@ -1,16 +1,75 @@
-# React + Vite
+# WILL × TND 合同ハッカソン 告知ページ制作デモ
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+このリポジトリは、GitHub初心者講座で「イシュー作成 → ブランチ作成 → コード修正 → プルリクエスト (PR) 作成」の流れを体験するためのデモ用プロジェクトです。
 
-Currently, two official plugins are available:
+## 1. 自分のリポジトリとしてコピーする
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+このリポジトリは**テンプレートリポジトリ**になっています。まずは以下の手順で自分のGitHubアカウントにコピーを作成しましょう。
 
-## React Compiler
+1. 右上にある **「Use this template」** ボタンをクリックします。
+2. **「Create a new repository」** を選択します。
+3. リポジトリ名は任意（例：`my-practice-hackathon`）でOKです。
+4. **「Create repository」** をクリックして完了！
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 2. 初期セットアップの手順
 
-## Expanding the ESLint configuration
+自分のリポジトリが作成できたら、ローカル環境（自分のPC）で開発できるようにセットアップします。
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+# 1. リポジトリをダウンロード（クローン）
+git clone <あなたのリポジトリのURL>
+cd <リポジトリ名>
+
+# 2. 必要なパッケージをインストール
+pnpm install
+
+# 3. 開発サーバーを起動
+pnpm run dev
+```
+
+ブラウザで `http://localhost:5173`（または表示されたURL）を開き、ページが表示されれば準備完了です。
+
+## 3. イシュー（課題）の取り組み方
+
+GitHub上の **"Issues"** タブにある課題を一つ選び、以下の手順で作業を進めます。
+
+1. **ブランチを作成する**
+   作業を始める前に、必ず新しいブランチ（作業用の枝）を作ります。
+   ```bash
+   # 例：ナビゲーションバーを作る場合
+   git checkout -b feature/add-navbar
+   ```
+2. **コードを修正する**
+   `App.jsx` や `index.css` を編集して、課題の内容を実装します。
+3. **修正を保存（コミット）する**
+   ```bash
+   git add .
+   git commit -m "feat: ナビゲーションバーを追加"
+   ```
+
+## 4. プルリクエスト (PR) の作り方
+
+修正が完了したら、GitHubにアップロードして確認を依頼します。
+
+1. **修正をアップロード（プッシュ）する**
+   ```bash
+   git push origin <作成したブランチ名>
+   ```
+2. **GitHub上でPRを作成する**
+   GitHubのリポジトリページに行くと、**「Compare & pull request」** という黄色いボタンが出ているのでクリックします。
+3. **内容を記載して送信**
+   タイトルと説明文を書き、**「Create pull request」** をクリックして完了です！
+
+## 5. 付録：よく使う Git コマンド一覧
+
+これだけ覚えておけば、まずは大丈夫です！
+
+| コマンド | 意味 |
+| :--- | :--- |
+| `git status` | 現在の修正状況を確認する |
+| `git log` | 過去のコミット履歴を見る |
+| `git branch` | 現在どのブランチにいるか確認する |
+| `git checkout main` | メインブランチに戻る |
+| `git pull origin main` | 最新のコードをダウンロードする |
+
+---
