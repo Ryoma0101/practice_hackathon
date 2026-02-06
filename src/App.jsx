@@ -26,6 +26,8 @@ function App() {
         </div>
       </section>
 
+      {/* 修正を加える */}
+
       {/* Schedule Section */}
       <section id="schedule" style={{ background: 'rgba(0,0,0,0.2)' }}>
         <div className="container">
